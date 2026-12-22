@@ -1,0 +1,33 @@
+fastapi>=0.115.0
+uvicorn[standard]>=0.32.0
+sqlalchemy>=2.0.36
+alembic>=1.14.0
+psycopg[binary]>=3.2.0
+pydantic[email]>=2.10.0
+pydantic-settings>=2.6.0
+passlib[bcrypt]>=1.7.4
+bcrypt>=4.0.1,<4.1.0; python_version < "3.13"
+bcrypt>=4.2.0; python_version >= "3.13"
+PyJWT>=2.9.0
+python-multipart>=0.0.17
+slowapi>=0.1.9
+pytest>=8.3.0
+httpx>=0.28.0
+
+# Module 3: LangGraph, LangChain, Vector Store, Embeddings & Document Processing
+langgraph>=1.0.0
+langchain>=1.0.0
+langchain-core>=1.0.0
+langchain-google-genai>=2.0.0
+langchain-openai>=0.3.0
+chromadb>=1.0.0
+sentence-transformers>=3.0.0
+pypdf>=5.0.0
+beautifulsoup4>=4.12.0
+
+# Module 6: OCR Document Processing & Information Extraction
+pytesseract>=0.3.13
+pymupdf>=1.24.0
+opencv-python-headless>=4.10.0
+pillow>=10.0.0
+# easyocr>=1.7.0  # Optional alternative OCR engine

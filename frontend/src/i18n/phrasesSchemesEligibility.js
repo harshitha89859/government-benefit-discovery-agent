@@ -1,0 +1,200 @@
+export const SCHEMES_AND_ELIGIBILITY_PHRASES = {
+  // Scheme Discovery & Details
+  "AI Scheme Discovery Agent": {
+    hi: "एआई योजना खोज एजेंट",
+    te: "AI పథకాల అన్వేషణ ఏజెంట్",
+  },
+  "Discover Government Schemes,": {
+    hi: "सरकारी योजनाएँ खोजें,",
+    te: "ప్రభుత్వ పథకాలను కనుగొనండి,",
+  },
+  "Describe what assistance you are looking for or let our LangGraph RAG agent search verified central and state welfare schemes tailored to your citizen profile.": {
+    hi: "बताएँ कि आपको किस सहायता की आवश्यकता है या हमारे LangGraph RAG एजेंट को अपनी प्रोफ़ाइल के अनुसार सत्यापित योजनाएँ खोजने दें।",
+    te: "మీకు ఏ సహాయం కావాలో వివరించండి లేదా మా LangGraph RAG ఏజెంట్ ద్వారా మీ ప్రొఫైల్‌కు తగిన ధృవీకరించిన పథకాలను కనుగొనండి.",
+  },
+  "Profile Context": { hi: "प्रोफ़ाइल संदर्भ", te: "ప్రొఫైల్ సందర్భం" },
+  "Location:": { hi: "स्थान:", te: "నివాసం:" },
+  "No citizen profile yet. Complete your profile for stronger personalized matching.": {
+    hi: "अभी नागरिक प्रोफ़ाइल नहीं बनी है। बेहतर व्यक्तिगत मिलान के लिए प्रोफ़ाइल पूरी करें।",
+    te: "ఇంకా పౌర ప్రొఫైల్ లేదు. మెరుగైన వ్యక్తిగత సరిపోలిక కోసం మీ ప్రొఫైల్‌ను పూర్తి చేయండి.",
+  },
+  "Ask the Scheme Discovery Agent (Natural Language Search)": {
+    hi: "योजना खोज एजेंट से पूछें (प्राकृतिक भाषा खोज)",
+    te: "పథకాల అన్వేషణ ఏజెంట్‌ను అడగండి (సహజ భాషా శోధన)",
+  },
+  "Example: I am an undergraduate student from Telangana. Show me government education assistance schemes.": {
+    hi: "उदाहरण: मैं तेलंगाना का स्नातक छात्र हूँ। मुझे सरकारी शिक्षा सहायता योजनाएँ दिखाएँ।",
+    te: "ఉదాహరణ: నేను తెలంగాణకు చెందిన డిగ్రీ విద్యార్థిని. నాకు ప్రభుత్వ విద్యా సహాయ పథకాలు చూపించండి.",
+  },
+  "Try:": { hi: "प्रयास करें:", te: "ప్రయత్నించండి:" },
+  "Scheme Category": { hi: "योजना श्रेणी", te: "పథక వర్గం" },
+  "State / Region Focus": { hi: "राज्य / क्षेत्र", te: "రాష్ట్రం / ప్రాంతం" },
+  "All India / Central + All States": {
+    hi: "अखिल भारतीय / केंद्रीय + सभी राज्य",
+    te: "అఖిల భారత / కేంద్ర + అన్ని రాష్ట్రాలు",
+  },
+  "Discover Schemes": { hi: "योजनाएँ खोजें", te: "పథకాలను కనుగొనండి" },
+  "Discovering Schemes...": { hi: "योजनाएँ खोजी जा रही हैं...", te: "పథకాలు కనుగొనబడుతున్నాయి..." },
+  "Retry Discovery": { hi: "पुनः खोजें", te: "మళ్లీ శోధించండి" },
+  "Running LangGraph Discovery & RAG Pipeline...": {
+    hi: "LangGraph खोज और RAG पाइपलाइन चल रही है...",
+    te: "LangGraph అన్వేషణ & RAG పైప్‌లైన్ నడుస్తోంది...",
+  },
+  "Retrieving profile context, analyzing search intent, querying ChromaDB and verified scheme records, ranking relevance, and verifying source citations.": {
+    hi: "प्रोफ़ाइल संदर्भ प्राप्त किया जा रहा है, खोज उद्देश्य का विश्लेषण हो रहा है और सत्यापित योजना रिकॉर्ड रैंक किए जा रहे हैं।",
+    te: "ప్రొఫైల్ వివరాలు తీసుకుని, శోధన ఉద్దేశ్యాన్ని విశ్లేషించి, ధృవీకరించిన పథకాలను ర్యాంక్ చేస్తున్నాము.",
+  },
+  "Discovery Workflow Stages Completed": {
+    hi: "पूर्ण खोज कार्यप्रणाली चरण",
+    te: "పూర్తయిన అన్వేషణ దశలు",
+  },
+  "Recommended Schemes (": { hi: "अनुशंसित योजनाएँ (", te: "సిఫార్సు చేసిన పథకాలు (" },
+  "No verified scheme records matched your current filters.": {
+    hi: "आपके वर्तमान फ़िल्टर से कोई सत्यापित योजना मेल नहीं खाई।",
+    te: "మీ ప్రస్తుత ఫిల్టర్‌లకు సరిపోయే ధృవీకరించిన పథకాలు లేవు.",
+  },
+  "Verified Government Schemes Catalog": {
+    hi: "सत्यापित सरकारी योजना कैटलॉग",
+    te: "ధృవీకరించబడిన ప్రభుత్వ పథకాల కేటలాగ్",
+  },
+  'Click "Discover Schemes" above for AI-ranked recommendations': {
+    hi: 'एआई-रैंक अनुशंसाओं के लिए ऊपर "योजनाएँ खोजें" पर क्लिक करें',
+    te: 'AI ర్యాంకింగ్ సూచనల కోసం పైన "పథకాలను కనుగొనండి" క్లిక్ చేయండి',
+  },
+  "No schemes ingested in the catalog yet. Ask an administrator to run scheme ingestion (`POST /api/v1/admin/schemes/ingest`) or seed the verified catalog.": {
+    hi: "कैटलॉग में अभी कोई योजना नहीं है। प्रशासक से कैटलॉग अंतर्ग्रहण चलाने का अनुरोध करें।",
+    te: "కేటలాగ్‌లో ఇంకా పథకాలు లేవు. అడ్మినిస్ట్రేటర్‌ను పథకాల ఇంజెషన్ నడపమని అడగండి.",
+  },
+  "Back to Discovery": { hi: "खोज पर वापस जाएँ", te: "అన్వేషణకు తిరిగి వెళ్లండి" },
+  "Loading scheme...": { hi: "योजना लोड हो रही है...", te: "పథకం లోడ్ అవుతోంది..." },
+  "Check My Eligibility": { hi: "मेरी पात्रता जाँचें", te: "నా అర్హతను తనిఖీ చేయండి" },
+  "View Document Checklist": { hi: "दस्तावेज़ चेकलिस्ट देखें", te: "పత్రాల చెక్‌లిస్ట్ చూడండి" },
+  "Prepare Application (Auto-Fill)": {
+    hi: "आवेदन तैयार करें (ऑटो-फ़िल)",
+    te: "దరఖాస్తు సిద్ధం చేయండి (ఆటో-ఫిల్)",
+  },
+  "Benefits & Target Group": { hi: "लाभ और लक्षित समूह", te: "ప్రయోజనాలు & లక్ష్య సమూహం" },
+  "Benefits:": { hi: "लाभ:", te: "ప్రయోజనాలు:" },
+  "For:": { hi: "लाभार्थी:", te: "లబ్ధిదారులు:" },
+  "Eligibility Snapshot": { hi: "पात्रता सारांश", te: "అర్హత సారాంశం" },
+  "Income:": { hi: "आय:", te: "ఆదాయం:" },
+  "Education:": { hi: "शिक्षा:", te: "విద్య:" },
+  "Documents Needed": { hi: "आवश्यक दस्तावेज़", te: "అవసరమైన పత్రాలు" },
+  "Check official portal for document list.": {
+    hi: "दस्तावेज़ सूची के लिए आधिकारिक पोर्टल देखें।",
+    te: "పత్రాల జాబితా కోసం అధికారిక పోర్టల్ చూడండి.",
+  },
+  "How to Apply": { hi: "आवेदन कैसे करें", te: "దరఖాస్తు విధానం" },
+  "Benefit:": { hi: "लाभ:", te: "ప్రయోజనం:" },
+  "Eligibility:": { hi: "पात्रता:", te: "అర్హత:" },
+  "Explore Details": { hi: "विवरण देखें", te: "వివరాలు చూడండి" },
+
+  // Eligibility Analysis & Report & History
+  "Eligibility Assessment History": {
+    hi: "पात्रता मूल्यांकन इतिहास",
+    te: "అర్హత అంచనా చరిత్ర",
+  },
+  "Your Previous Eligibility Checks": {
+    hi: "आपकी पिछली पात्रता जाँचें",
+    te: "మీ మునుపటి అర్హత తనిఖీలు",
+  },
+  "Review past scheme evaluations or recheck eligibility after updating your Citizen Profile.": {
+    hi: "पिछले योजना मूल्यांकन देखें या नागरिक प्रोफ़ाइल अपडेट करने के बाद पुनः पात्रता जाँचें।",
+    te: "గత పథక మూల్యాంకనాలను చూడండి లేదా మీ పౌర ప్రొఫైల్‌ను అప్‌డేట్ చేసిన తర్వాత మళ్లీ తనిఖీ చేయండి.",
+  },
+  "Discover Schemes": { hi: "योजनाएँ खोजें", te: "పథకాలను కనుగొనండి" },
+  "Loading your eligibility history...": {
+    hi: "आपका पात्रता इतिहास लोड हो रहा है...",
+    te: "మీ అర్హత చరిత్ర లోడ్ అవుతోంది...",
+  },
+  "No Eligibility Checks Yet": {
+    hi: "अभी तक कोई पात्रता जाँच नहीं की गई",
+    te: "ఇంకా అర్హత తనిఖీలు ఏవీ చేయబడలేదు",
+  },
+  'Select any scheme from Scheme Discovery and click "Check My Eligibility" to generate a detailed report.': {
+    hi: 'विस्तृत रिपोर्ट बनाने के लिए योजना खोज से कोई योजना चुनें और "मेरी पात्रता जाँचें" क्लिक करें।',
+    te: 'వివరణాత్మక నివేదిక కోసం పథకాల అన్వేషణ నుండి ఒక పథకాన్ని ఎంచుకుని "నా అర్హతను తనిఖీ చేయండి" క్లిక్ చేయండి.',
+  },
+  "Browse Schemes": { hi: "योजनाएँ ब्राउज़ करें", te: "పథకాలను చూడండి" },
+  "Rule v": { hi: "नियम v", te: "నియమం v" },
+  "Satisfied:": { hi: "संतुष्ट:", te: "పూర్తయినవి:" },
+  "• Not Satisfied:": { hi: "• असंतुष्ट:", te: "• సరిపోలనివి:" },
+  "• Missing:": { hi: "• अपूर्ण:", te: "• లోపించినవి:" },
+  "• Manual Review:": { hi: "• मैन्युअल समीक्षा:", te: "• మాన్యువల్ సమీక్ష:" },
+  "Recheck Eligibility": { hi: "पात्रता पुनः जाँचें", te: "అర్హతను మళ్లీ తనిఖీ చేయండి" },
+  "View Report": { hi: "रिपोर्ट देखें", te: "నివేదిక చూడండి" },
+  "Back to Assessment History": {
+    hi: "मूल्यांकन इतिहास पर वापस जाएँ",
+    te: "అంచనా చరిత్రకు తిరిగి వెళ్లండి",
+  },
+  "View Scheme Details": { hi: "योजना विवरण देखें", te: "పథకం వివరాలు చూడండి" },
+  "Loading eligibility report...": {
+    hi: "पात्रता रिपोर्ट लोड हो रही है...",
+    te: "అర్హత నివేదిక లోడ్ అవుతోంది...",
+  },
+  "Back to Scheme Details": { hi: "योजना विवरण पर वापस जाएँ", te: "పథకం వివరాలకు తిరిగి వెళ్లండి" },
+  "View Assessment History": { hi: "मूल्यांकन इतिहास देखें", te: "అంచనా చరిత్ర చూడండి" },
+  "Loading scheme eligibility criteria...": {
+    hi: "योजना पात्रता मानदंड लोड हो रहे हैं...",
+    te: "పథక అర్హత నిబంధనలు లోడ్ అవుతున్నాయి...",
+  },
+  "Eligibility Checker": {
+    hi: "पात्रता जाँचकर्ता",
+    te: "అర్హత తనిఖీ",
+  },
+  "Evaluating Rules...": { hi: "नियमों का मूल्यांकन हो रहा है...", te: "నియమాలు తనిఖీ చేయబడుతున్నాయి..." },
+  "Check Eligibility": { hi: "पात्रता जाँचें", te: "అర్హత తనిఖీ చేయండి" },
+  "Published Eligibility Criteria (": {
+    hi: "प्रकाशित पात्रता मानदंड (",
+    te: "ప్రచురించబడిన అర్హత నిబంధనలు (",
+  },
+  "No machine-readable rules are configured yet; clicking Check Eligibility will mark this scheme for manual verification.": {
+    hi: "अभी मशीन-पठनीय नियम कॉन्फ़िगर नहीं हैं; पात्रता जाँचें क्लिक करने पर यह योजना मैन्युअल सत्यापन के लिए चिह्नित होगी।",
+    te: "ఇంకా నియమాలు కాన్ఫిగర్ చేయబడలేదు; అర్హత తనిఖీ క్లిక్ చేస్తే ఇది మాన్యువల్ సమీక్షకు గుర్తించబడుతుంది.",
+  },
+  "Running LangGraph eligibility analysis against your Citizen Profile and verified scheme rules...": {
+    hi: "आपकी नागरिक प्रोफ़ाइल और सत्यापित योजना नियमों के साथ LangGraph पात्रता विश्लेषण चल रहा है...",
+    te: "మీ పౌర ప్రొఫైల్ మరియు ధృవీకరించిన పథక నియమాలతో LangGraph అర్హత విశ్లేషణ నడుస్తోంది...",
+  },
+  "Potentially Eligible": { hi: "संभावित रूप से पात्र", te: "అర్హత ఉండవచ్చు" },
+  "Not Eligible": { hi: "पात्र नहीं", te: "అర్హులు కారు" },
+  "Needs More Information": { hi: "अधिक जानकारी आवश्यक", te: "మరింత సమాచారం అవసరం" },
+  "Needs Manual Review": { hi: "मैन्युअल समीक्षा आवश्यक", te: "మాన్యువల్ సమీక్ష అవసరం" },
+  Satisfied: { hi: "संतुष्ट", te: "పూర్తయింది" },
+  "Not Satisfied": { hi: "असंतुष्ट", te: "సరిపోలలేదు" },
+  Unknown: { hi: "अज्ञात", te: "తెలియదు" },
+  "Manual Review": { hi: "मैन्युअल समीक्षा", te: "మాన్యువల్ సమీక్ష" },
+  "View Required Documents": { hi: "आवश्यक दस्तावेज़ देखें", te: "అవసరమైన పత్రాలు చూడండి" },
+  "Missing Information Needed": { hi: "आवश्यक अपूर्ण जानकारी", te: "అవసరమైన లోపించిన సమాచారం" },
+  "Unprovided profile fields are never counted as a failure. Update your Citizen Profile and recheck.": {
+    hi: "अपूर्ण प्रोफ़ाइल फ़ील्ड को कभी विफलता नहीं माना जाता। अपनी नागरिक प्रोफ़ाइल अपडेट करें और पुनः जाँचें।",
+    te: "నమోదు చేయని ప్రొఫైల్ వివరాలను ఎప్పుడూ అనర్హతగా లెక్కించము. మీ ప్రొఫైల్ అప్‌డేట్ చేసి మళ్లీ తనిఖీ చేయండి.",
+  },
+  "Update Citizen Profile": { hi: "नागरिक प्रोफ़ाइल अपडेट करें", te: "పౌర ప్రొఫైల్ అప్‌డేట్ చేయండి" },
+  "Eligibility Condition Breakdown": {
+    hi: "पात्रता शर्तों का विवरण",
+    te: "అర్హత నిబంధనల వివరణ",
+  },
+  "No structured machine-readable criteria are published yet for this scheme.": {
+    hi: "इस योजना के लिए अभी तक संरचित पात्रता नियम प्रकाशित नहीं हुए हैं।",
+    te: "ఈ పథకానికి ఇంకా నిర్మాణాత్మక అర్హత నిబంధనలు ప్రచురించబడలేదు.",
+  },
+  "Eligibility Condition": { hi: "पात्रता शर्त", te: "అర్హత నిబంధన" },
+  "Citizen Information": { hi: "नागरिक जानकारी", te: "పౌర సమాచారం" },
+  "Required Rule": { hi: "आवश्यक नियम", te: "అవసరమైన నియమం" },
+  Result: { hi: "परिणाम", te: "ఫలితం" },
+  "Conditions Satisfied (": { hi: "संतुष्ट शर्तें (", te: "పూర్తయిన నిబంధనలు (" },
+  "No conditions satisfied yet.": { hi: "अभी कोई शर्त संतुष्ट नहीं है।", te: "ఇంకా ఏ నిబంధనలు పూర్తి కాలేదు." },
+  "Conditions Not Satisfied (": { hi: "असंतुष्ट शर्तें (", te: "సరిపోలని నిబంధనలు (" },
+  "No unsatisfied conditions detected.": {
+    hi: "कोई असंतुष्ट शर्त नहीं मिली।",
+    te: "సరిపోలని నిబంధనలు ఏవీ లేవు.",
+  },
+  "Requires Manual Verification (": {
+    hi: "मैन्युअल सत्यापन आवश्यक (",
+    te: "మాన్యువల్ ధృవీకరణ అవసరం (",
+  },
+  "Recommendations & Next Steps": { hi: "अनुशंसाएँ और अगले कदम", te: "సూచనలు & తదుపరి చర్యలు" },
+  Evaluated: { hi: "मूल्यांकित", te: "పరిశీలించబడింది" },
+  "Rules verified": { hi: "नियम सत्यापित", te: "నియమాలు ధృవీకరించబడ్డాయి" },
+};
